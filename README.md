@@ -23,12 +23,16 @@ Cybersecurity student at Rochester Institute of Technology, focused on vulnerabi
 | [CVE-2026-160698](https://cveawg.mitre.org/api/cve/CVE-2026-160698) · [GHSA-jrqg-57x3-wh29](https://github.com/vstorm-co/full-stack-ai-agent-template/security/advisories/GHSA-jrqg-57x3-wh29) | Vstorm Full-Stack AI Agent Template | Cross-tenant RAG authorization failures and unauthenticated status streams | GitHub Advisory reporter: `Jeffy123-zhu` · High severity |
 | [CVE-2026-160699](https://cveawg.mitre.org/api/cve/CVE-2026-160699) | VoiceMode | MCP installer path control enabling arbitrary writable-directory deletion or destructive Git cleanup | [VoiceMode v9.2.0](https://github.com/mbailey/voicemode/releases/tag/v9.2.0) credits `@Jeffy123-zhu` |
 
-### Pending Coordinated Disclosures
+### Coordinated Disclosure Pipeline
 
-- **1 additional CVE reserved** with a vendor CNA
-- **5 private GitHub Security Advisories** in coordinated disclosure
+- **1 additional CVE reserved** with **Red Hat Product Security**
+- **5 private GitHub Security Advisories** coordinated with **Canonical**, **Alibaba Cloud**, and open-source maintainers
 
 Identifiers, affected products, and technical details will be added after the CNA or vendor publishes them.
+
+### Responsible Disclosure Experience
+
+Additional reports have been submitted through security channels at **OpenAI**, **Ericsson**, the **Apache Software Foundation**, **Oracle**, **Cisco**, **Snowflake**, **Elastic**, **CISA**, and **GSA**. Submission does not imply confirmation; publicly verified credits are listed above.
 
 ## Professional Affiliation & Contributions
 
