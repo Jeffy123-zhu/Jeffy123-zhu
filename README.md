@@ -23,7 +23,12 @@ Cybersecurity student at Rochester Institute of Technology, focused on vulnerabi
 | [CVE-2026-160698](https://cveawg.mitre.org/api/cve/CVE-2026-160698) · [GHSA-jrqg-57x3-wh29](https://github.com/vstorm-co/full-stack-ai-agent-template/security/advisories/GHSA-jrqg-57x3-wh29) | Vstorm Full-Stack AI Agent Template | Cross-tenant RAG authorization failures and unauthenticated status streams | GitHub Advisory reporter: `Jeffy123-zhu` · High severity |
 | [CVE-2026-160699](https://cveawg.mitre.org/api/cve/CVE-2026-160699) | VoiceMode | MCP installer path control enabling arbitrary writable-directory deletion or destructive Git cleanup | [VoiceMode v9.2.0](https://github.com/mbailey/voicemode/releases/tag/v9.2.0) credits `@Jeffy123-zhu` |
 
-Additional coordinated disclosures are being handled privately by vendors and open-source security teams. Details stay private until publication.
+### Pending Coordinated Disclosures
+
+- **1 additional CVE reserved** with a vendor CNA
+- **5 private GitHub Security Advisories** in coordinated disclosure
+
+Identifiers, affected products, and technical details will be added after the CNA or vendor publishes them.
 
 ## Professional Affiliation & Contributions
 
