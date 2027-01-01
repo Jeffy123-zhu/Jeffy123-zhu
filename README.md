@@ -9,6 +9,7 @@ Cybersecurity student at Rochester Institute of Technology, focused on vulnerabi
 [![GitHub](https://img.shields.io/badge/GitHub-Jeffy123--zhu-181717?style=flat-square&logo=github)](https://github.com/Jeffy123-zhu)
 [![RIT](https://img.shields.io/badge/Cybersecurity-RIT-F76902?style=flat-square)](https://www.rit.edu/computing/department-cybersecurity)
 [![Email](https://img.shields.io/badge/Email-jeffyzhu62%40gmail.com-0A66C2?style=flat-square)](mailto:jeffyzhu62@gmail.com)
+[![OWASP](https://img.shields.io/badge/OWASP-Member%20%26%20Contributor-000000?style=flat-square&logo=owasp&logoColor=white)](https://owasp.org/)
 
 </div>
 
@@ -23,6 +24,11 @@ Cybersecurity student at Rochester Institute of Technology, focused on vulnerabi
 | [CVE-2026-160699](https://cveawg.mitre.org/api/cve/CVE-2026-160699) | VoiceMode | MCP installer path control enabling arbitrary writable-directory deletion or destructive Git cleanup | [VoiceMode v9.2.0](https://github.com/mbailey/voicemode/releases/tag/v9.2.0) credits `@Jeffy123-zhu` |
 
 Additional coordinated disclosures are being handled privately by vendors and open-source security teams. Details stay private until publication.
+
+## Professional Affiliation & Contributions
+
+- **OWASP Foundation Member**
+- **OWASP Contributor:** authored and merged [OWASP/wrongsecrets #2638](https://github.com/OWASP/wrongsecrets/pull/2638), adding a hard cloud-log secret leakage challenge for AWS, GCP, and Azure with eight passing tests.
 
 ## Open Source
 
